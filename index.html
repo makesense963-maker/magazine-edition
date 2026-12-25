@@ -1,0 +1,1891 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE MADAARBEE EDIT ✦ Special Office Issue</title>
+  <meta name="description" content="A bright, playful editorial rom-com magazine &amp; Hollywood GIF issue starring Shaik Madaarbee." />
+
+  <!-- Google Fonts: Fraunces + Plus Jakarta Sans + Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500;1,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Free Open-Source Plugin Styles -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+  <style>
+/* =====================================================================
+   THE MADAARBEE EDIT — Editorial Rom-Com Magazine Theme
+   Bright, playful, sunlit cream & cherry-soda blush design
+   ===================================================================== */
+
+:root {
+  --bg: #fff9f5;
+  --surface: #ffffff;
+  --surface-alt: #fff2ed;
+  --ink: #22171c;
+  --ink-soft: #5f4c53;
+  --ink-muted: #8f7a82;
+  --border: rgba(34, 23, 28, 0.10);
+  --border-strong: rgba(34, 23, 28, 0.18);
+
+  --cherry: #e84871;
+  --cherry-dark: #c9335a;
+  --cherry-soft: #ffe4ec;
+  --peach: #ff9d78;
+  --peach-soft: #ffe8de;
+  --butter: #ffd966;
+  --butter-soft: #fff5cc;
+  --lavender: #dfd5fb;
+  --lavender-ink: #5a4399;
+  --mint: #c9f0e0;
+  --mint-ink: #1e6c4e;
+
+  --shadow-card: 0 18px 42px rgba(59, 26, 40, 0.10);
+  --shadow-pop: 0 26px 64px rgba(59, 26, 40, 0.16);
+  --shadow-sm: 0 8px 20px rgba(59, 26, 40, 0.08);
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-hand: "Caveat", "Segoe Print", cursive;
+
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.58;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1180px, 100% - 2.4rem);
+  margin: 0 auto;
+}
+
+.section {
+  position: relative;
+  z-index: 2;
+  padding: 5.2rem 0;
+}
+
+.alt-surface {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(255, 224, 232, 0.55), transparent 45%),
+    radial-gradient(circle at 90% 80%, rgba(255, 244, 200, 0.55), transparent 45%),
+    var(--surface-alt);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---------------- SOFT BACKGROUND BLOBS ---------------- */
+.bg-decor {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(85px);
+  opacity: 0.42;
+}
+
+.blob-peach {
+  width: 38vw;
+  height: 38vw;
+  top: -12vw;
+  left: -8vw;
+  background: #ffd3c0;
+}
+
+.blob-pink {
+  width: 36vw;
+  height: 36vw;
+  top: 12vh;
+  right: -10vw;
+  background: #ffd1e0;
+}
+
+.blob-lavender {
+  width: 34vw;
+  height: 34vw;
+  bottom: -10vw;
+  left: 20vw;
+  background: #e5dcff;
+}
+
+.blob-butter {
+  width: 28vw;
+  height: 28vw;
+  bottom: 18vh;
+  right: 12vw;
+  background: #ffefc0;
+}
+
+/* ---------------- MASTHEAD ---------------- */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 249, 245, 0.88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1.5px solid var(--border);
+}
+
+.masthead-bar {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.issue-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.issue-badge {
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.masthead-logo {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+
+.masthead-logo em {
+  font-style: italic;
+  color: var(--cherry);
+}
+
+.masthead-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.masthead-nav a:hover {
+  color: var(--cherry);
+}
+
+.masthead-nav .nav-cta {
+  padding: 0.42rem 0.92rem;
+  border-radius: 999px;
+  background: var(--cherry-soft);
+  color: var(--cherry-dark);
+  border: 1px solid rgba(232, 72, 113, 0.25);
+}
+
+/* ---------------- BUTTONS ---------------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.86rem 1.48rem;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.22s ease, background 0.2s ease;
+}
+
+.btn i,
+.btn svg {
+  width: 17px;
+  height: 17px;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-cherry {
+  background: var(--cherry);
+  color: #fff;
+  box-shadow: 0 12px 26px rgba(232, 72, 113, 0.30);
+}
+
+.btn-cherry:hover {
+  background: var(--cherry-dark);
+  box-shadow: 0 16px 32px rgba(232, 72, 113, 0.38);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-outline:hover {
+  border-color: var(--cherry);
+  color: var(--cherry-dark);
+}
+
+.btn-lg {
+  padding: 0.98rem 1.65rem;
+  font-size: 0.96rem;
+}
+
+/* ---------------- COVER HERO ---------------- */
+.cover-section {
+  position: relative;
+  z-index: 2;
+  padding-top: 3.4rem;
+}
+
+.cover-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 3.2rem;
+  align-items: center;
+  padding-bottom: 3.6rem;
+}
+
+.cover-stickers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 1.15rem;
+}
+
+.sticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.36rem 0.82rem;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1.5px solid var(--ink);
+  box-shadow: 2px 3px 0 var(--ink);
+}
+
+.sticker i,
+.sticker svg {
+  width: 14px;
+  height: 14px;
+}
+
+.sticker-pink {
+  background: var(--cherry-soft);
+  color: var(--cherry-dark);
+}
+
+.sticker-butter {
+  background: var(--butter-soft);
+  color: #6b4e00;
+}
+
+.cover-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--cherry);
+}
+
+.cover-title {
+  margin: 0 0 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 5.2vw, 4.45rem);
+  font-weight: 800;
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+}
+
+.highlight-word {
+  position: relative;
+  display: inline-block;
+  font-style: italic;
+  color: var(--cherry);
+}
+
+.highlight-word::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: 4px;
+  height: 13px;
+  background: var(--butter);
+  opacity: 0.65;
+  z-index: -1;
+  border-radius: 4px;
+  transform: rotate(-1deg);
+}
+
+.typed-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 44px;
+  padding: 0.45rem 0.95rem;
+  margin-bottom: 1.2rem;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--ink);
+  max-width: 100%;
+}
+
+.typed-tag {
+  padding: 0.18rem 0.5rem;
+  border-radius: 6px;
+  background: var(--cherry);
+  color: #fff;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.cover-desc {
+  margin: 0 0 1.45rem;
+  max-width: 560px;
+  font-size: 1.02rem;
+  color: var(--ink-soft);
+}
+
+.mood-bar {
+  margin-bottom: 1.5rem;
+}
+
+.mood-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-bottom: 0.5rem;
+}
+
+.mood-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.mood-pill {
+  padding: 0.48rem 0.92rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mood-pill:hover {
+  border-color: var(--cherry);
+  color: var(--cherry-dark);
+}
+
+.mood-pill.active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+  box-shadow: 0 8px 18px rgba(34, 23, 28, 0.22);
+}
+
+.cover-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* Polaroid Hero Card */
+.cover-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.polaroid-hero {
+  position: relative;
+  width: min(410px, 100%);
+  padding: 1.15rem 1.15rem 1.35rem;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 10px 12px 0 rgba(232, 72, 113, 0.22), var(--shadow-pop);
+  transform: rotate(2.2deg);
+  transform-style: preserve-3d;
+}
+
+.washi-tape {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 112px;
+  height: 28px;
+  background: rgba(255, 217, 102, 0.78);
+  border: 1px dashed rgba(34, 23, 28, 0.18);
+  border-radius: 4px;
+  z-index: 3;
+}
+
+.cover-stamp {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: var(--cherry);
+  color: #fff;
+  border: 2.5px solid #fff;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(12deg);
+  z-index: 4;
+  line-height: 1.05;
+}
+
+.cover-stamp span {
+  font-size: 0.56rem;
+  letter-spacing: 0.1em;
+  font-weight: 800;
+}
+
+.cover-stamp strong {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.polaroid-frame {
+  position: relative;
+  aspect-ratio: 4 / 3.4;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f5ebe8;
+  border: 1.5px solid var(--border);
+}
+
+.polaroid-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.frame-chip {
+  position: absolute;
+  left: 0.7rem;
+  bottom: 0.7rem;
+  padding: 0.28rem 0.68rem;
+  border-radius: 999px;
+  background: rgba(34, 23, 28, 0.78);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  backdrop-filter: blur(6px);
+}
+
+.polaroid-caption {
+  padding-top: 0.9rem;
+}
+
+.hand-note {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-hand);
+  font-size: 1.55rem;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.polaroid-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.mini-heart {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  background: var(--cherry-soft);
+  color: var(--cherry-dark);
+  border: 1.5px solid rgba(232, 72, 113, 0.28);
+  font-weight: 800;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: transform 0.16s ease;
+}
+
+.mini-heart:hover {
+  transform: scale(1.08);
+}
+
+.sticky-note {
+  position: relative;
+  align-self: center;
+  width: min(320px, 92%);
+  padding: 0.72rem 1.05rem;
+  background: var(--butter-soft);
+  border: 1.5px solid var(--ink);
+  box-shadow: 4px 5px 0 rgba(34, 23, 28, 0.14);
+  border-radius: 10px;
+  transform: rotate(-1.5deg);
+  z-index: 4;
+}
+
+.sticky-note span {
+  font-family: var(--font-hand);
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--cherry-dark);
+}
+
+.sticky-note p {
+  margin: 0.15rem 0 0;
+  font-size: 0.74rem;
+  line-height: 1.32;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* Marquee Ticker */
+.marquee-wrap {
+  background: var(--ink);
+  color: #fff6f2;
+  padding: 0.72rem 0;
+  overflow: hidden;
+  border-top: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+}
+
+.marquee-track {
+  display: flex;
+  gap: 2.6rem;
+  white-space: nowrap;
+  width: max-content;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ---------------- SECTION HEADS ---------------- */
+.sec-head {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 2.4rem;
+}
+
+.sec-tag {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  padding: 0.28rem 0.82rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border: 1.5px solid var(--ink);
+}
+
+.tag-pink { background: var(--cherry-soft); color: var(--cherry-dark); }
+.tag-butter { background: var(--butter-soft); color: #6b4e00; }
+.tag-lavender { background: var(--lavender); color: var(--lavender-ink); }
+.tag-peach { background: var(--peach-soft); color: #8c3718; }
+
+.sec-title {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.05rem, 4vw, 3.05rem);
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.sec-title em {
+  font-style: italic;
+  color: var(--cherry);
+}
+
+.sec-sub {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 1rem;
+}
+
+/* ---------------- FILTER CONTROLS ---------------- */
+.carousel-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-chip {
+  padding: 0.52rem 1.08rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-weight: 700;
+  font-size: 0.84rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-chip:hover {
+  border-color: var(--cherry);
+  color: var(--cherry-dark);
+}
+
+.filter-chip.active {
+  background: var(--cherry);
+  color: #fff;
+  border-color: var(--cherry);
+  box-shadow: 0 10px 22px rgba(232, 72, 113, 0.25);
+}
+
+/* ---------------- BUBBLE POP ARCADE ---------------- */
+.pop-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-bottom: 1.6rem;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.text-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 0;
+  background: none;
+  color: var(--cherry-dark);
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.text-btn svg, .text-btn i {
+  width: 15px;
+  height: 15px;
+}
+
+.bubble-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.95rem;
+  max-width: 820px;
+  margin: 0 auto 1.6rem;
+}
+
+.bubble-btn {
+  position: relative;
+  min-height: 92px;
+  padding: 0.8rem;
+  border-radius: 22px;
+  border: 2px solid var(--ink);
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 5px 0 var(--ink);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+}
+
+.bubble-btn:hover:not(.is-popped) {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 var(--ink);
+}
+
+.bubble-btn:active:not(.is-popped) {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 var(--ink);
+}
+
+.bubble-btn.is-popped {
+  background: #f5efec !important;
+  color: var(--ink-muted);
+  box-shadow: none;
+  border-style: dashed;
+  transform: scale(0.95);
+  font-size: 0.78rem;
+}
+
+.b-emoji {
+  font-size: 1.45rem;
+}
+
+.tone-pink { background: var(--cherry-soft); }
+.tone-butter { background: var(--butter-soft); }
+.tone-lavender { background: var(--lavender); }
+.tone-mint { background: var(--mint); }
+.tone-peach { background: var(--peach-soft); }
+
+.pop-reveal-banner {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.15rem 1.45rem;
+  border-radius: var(--radius-lg);
+  background: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: 5px 6px 0 rgba(232, 72, 113, 0.22);
+  display: flex;
+  align-items: center;
+  gap: 0.95rem;
+}
+
+.reveal-emoji {
+  font-size: 1.85rem;
+  flex-shrink: 0;
+}
+
+.pop-reveal-banner p {
+  margin: 0;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* ---------------- POLAROID WALL ---------------- */
+.wall-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.2rem;
+}
+
+.wall-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: #fff;
+  border: 1.5px solid var(--ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.wall-pill i, .wall-pill svg {
+  width: 15px;
+  height: 15px;
+  color: var(--cherry);
+}
+
+.wall-pill-btn {
+  cursor: pointer;
+  background: var(--cherry-soft);
+  color: var(--cherry-dark);
+  transition: transform 0.18s ease;
+}
+
+.wall-pill-btn:hover {
+  transform: translateY(-2px);
+}
+
+.polaroid-wall {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.wall-card {
+  position: relative;
+  background: #fff;
+  border: 1.8px solid var(--ink);
+  border-radius: 14px;
+  padding: 0.72rem 0.72rem 1.05rem;
+  box-shadow: 5px 7px 0 rgba(34, 23, 28, 0.10);
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.wall-card:nth-child(3n+1) { transform: rotate(-1.2deg); }
+.wall-card:nth-child(3n+2) { transform: rotate(1.1deg); }
+.wall-card:nth-child(3n+3) { transform: rotate(-0.6deg); }
+
+.wall-card:hover {
+  transform: rotate(0deg) translateY(-6px);
+  box-shadow: 8px 12px 0 rgba(232, 72, 113, 0.22);
+  z-index: 3;
+}
+
+.wall-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #f5ebe8;
+}
+
+.wall-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wall-heart {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid var(--ink);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--ink);
+  font-size: 0.95rem;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.wall-heart.is-liked {
+  background: var(--cherry);
+  color: #fff;
+  border-color: var(--cherry);
+}
+
+.wall-body {
+  padding-top: 0.7rem;
+}
+
+.wall-body h3 {
+  margin: 0 0 0.15rem;
+  font-family: var(--font-hand);
+  font-size: 1.48rem;
+  line-height: 1.1;
+}
+
+.wall-body p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-soft);
+}
+
+/* ---------------- FINALE TICKET ---------------- */
+.finale-ticket {
+  position: relative;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 2.8rem 2.4rem;
+  text-align: center;
+  background: #fff;
+  border: 2.5px solid var(--ink);
+  border-radius: var(--radius-xl);
+  box-shadow: 10px 12px 0 var(--cherry-soft), var(--shadow-pop);
+}
+
+.ticket-notch {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2.5px solid var(--ink);
+}
+
+.notch-l { left: -16px; }
+.notch-r { right: -16px; }
+
+.finale-title {
+  margin: 0.5rem 0 0.65rem;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.95rem);
+  line-height: 1.1;
+}
+
+.finale-title em {
+  color: var(--cherry);
+  font-style: italic;
+}
+
+.finale-sub {
+  margin: 0 auto 1.5rem;
+  max-width: 520px;
+  color: var(--ink-soft);
+}
+
+.finale-gif-frame {
+  width: min(360px, 100%);
+  aspect-ratio: 16 / 10;
+  margin: 0 auto 1.6rem;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  background: #f5ebe8;
+}
+
+.finale-gif-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.finale-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-bottom: 1.8rem;
+}
+
+.reply-strip {
+  padding-top: 1.3rem;
+  border-top: 2px dashed var(--border-strong);
+}
+
+.reply-strip-label {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin-bottom: 0.65rem;
+}
+
+.reply-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.reply-pill {
+  padding: 0.48rem 0.92rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.reply-pill:hover {
+  border-color: var(--cherry);
+  background: var(--cherry-soft);
+  color: var(--cherry-dark);
+}
+
+/* ---------------- FOOTER ---------------- */
+.site-footer {
+  position: relative;
+  z-index: 2;
+  padding: 2.2rem 0 3.4rem;
+  text-align: center;
+  border-top: 1.5px solid var(--border);
+}
+
+.footer-brand {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.footer-brand em {
+  color: var(--cherry);
+  font-style: italic;
+}
+
+.footer-copy {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+/* ---------------- FLOATING RANDOM GIF FAB ---------------- */
+.fab-gif {
+  position: fixed;
+  right: 1.3rem;
+  bottom: 1.3rem;
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+  padding: 0.78rem 1.15rem;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  background: var(--butter);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 800;
+  box-shadow: 4px 5px 0 var(--ink);
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.fab-gif i, .fab-gif svg {
+  width: 17px;
+  height: 17px;
+}
+
+.fab-gif:hover {
+  transform: translateY(-3px);
+  box-shadow: 6px 8px 0 var(--ink);
+}
+
+/* SweetAlert2 custom framing */
+.swal-mag-popup {
+  border: 2.5px solid var(--ink) !important;
+  border-radius: 22px !important;
+  box-shadow: 8px 10px 0 rgba(232, 72, 113, 0.28) !important;
+  font-family: var(--font-sans) !important;
+}
+
+.swal-mag-gif {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1.8px solid var(--ink);
+  margin-bottom: 0.7rem;
+}
+
+/* Fallback modal when SweetAlert2 CDN is offline */
+.offline-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(34, 23, 28, 0.55);
+  backdrop-filter: blur(8px);
+}
+
+.offline-modal-card {
+  width: min(460px, 100%);
+  background: #fff;
+  border: 2.5px solid var(--ink);
+  border-radius: 22px;
+  padding: 1.3rem;
+  text-align: center;
+  box-shadow: 8px 10px 0 rgba(232, 72, 113, 0.3);
+}
+
+.offline-modal-card img {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1.5px solid var(--ink);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 980px) {
+  .cover-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .masthead-nav {
+    display: none;
+  }
+
+  .polaroid-wall {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bubble-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding: 3.8rem 0;
+  }
+
+  .issue-meta {
+    display: none;
+  }
+
+  .masthead-bar {
+    justify-content: center;
+  }
+
+  .polaroid-wall {
+    grid-template-columns: 1fr;
+  }
+
+  .bubble-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sticky-note {
+    display: none;
+  }
+
+  .finale-ticket {
+    padding: 2rem 1.3rem;
+  }
+
+  .ticket-notch {
+    display: none;
+  }
+
+  .fab-gif span {
+    display: none;
+  }
+
+  .fab-gif {
+    padding: 0.85rem;
+  }
+}
+
+</style>
+</head>
+<body>
+  <!-- Subtle Paper Grain & Soft Color Blobs -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="blob blob-peach"></div>
+    <div class="blob blob-pink"></div>
+    <div class="blob blob-lavender"></div>
+    <div class="blob blob-butter"></div>
+  </div>
+
+  <!-- TOP EDITORIAL MASTHEAD NAV -->
+  <header class="masthead" id="masthead">
+    <div class="container masthead-bar">
+      <div class="issue-meta">
+        <span class="issue-badge">Issue No. 01</span>
+        <span class="issue-date">Special Office Rescue</span>
+      </div>
+
+      <a href="#cover" class="masthead-logo">
+        THE <em>Madaarbee</em> EDIT
+      </a>
+
+      <nav class="masthead-nav" aria-label="Magazine sections">
+        <a href="#bubble-pop">Stress Pop</a>
+        <a href="#polaroids">Polaroid Wall</a>
+        <a href="#finale" class="nav-cta">Verdict ✦</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. MAGAZINE COVER HERO (NO BLOCKING OVERLAY!) -->
+    <section id="cover" class="cover-section">
+      <div class="container cover-grid">
+        <div class="cover-copy" data-aos="fade-right">
+          <div class="cover-stickers">
+            <span class="sticker sticker-pink">
+              <i data-lucide="sparkles"></i> 100% Office-Safe
+            </span>
+            <span class="sticker sticker-butter">
+              <i data-lucide="coffee"></i> Hair Clinic Exclusive
+            </span>
+          </div>
+
+          <p class="cover-kicker">Starring • Shaik Madaarbee</p>
+          <h1 class="cover-title">
+            Breaking News:<br />
+            <span class="highlight-word">Local Headache</span><br />
+            Just Got Out-Charmed.
+          </h1>
+
+          <div class="typed-banner" aria-live="polite">
+            <span class="typed-tag">LIVE</span>
+            <span id="typed-headline"></span>
+          </div>
+
+            <p class="cover-desc">
+            Forget boring "get well soon" texts. Welcome to your own sunny, cheeky, rom-com magazine issue —
+            packed with <strong>20 cute &amp; funny Hollywood GIFs</strong>, silent desk stress-busters, and
+            just enough charm to make the hair clinic wonder why you're grinning at your screen.
+          </p>
+
+          <!-- Interactive Cover Mood Switcher -->
+          <div class="mood-bar">
+            <span class="mood-label">Pick your cover mood:</span>
+            <div class="mood-pills" role="group" aria-label="Cover mood">
+              <button class="mood-pill active" type="button" data-mood="blush">Blushing 😳</button>
+              <button class="mood-pill" type="button" data-mood="laugh">Cracking Up 😂</button>
+              <button class="mood-pill" type="button" data-mood="pamper">Pampered ☕</button>
+              <button class="mood-pill" type="button" data-mood="drama">Dramatic 🎬</button>
+            </div>
+          </div>
+
+          <div class="cover-actions">
+            <a href="#polaroids" class="btn btn-cherry">
+              <i data-lucide="images"></i>
+              <span>Browse the Polaroid Wall</span>
+            </a>
+            <button id="random-gif-hero-btn" class="btn btn-outline" type="button">
+              <i data-lucide="shuffle"></i>
+              <span>Surprise Me With a GIF</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3D Tilt Interactive Polaroid Cover -->
+        <div class="cover-visual" data-aos="fade-left" data-aos-delay="120">
+          <div class="polaroid-hero" data-tilt data-tilt-max="8" data-tilt-speed="450" data-tilt-glare data-tilt-max-glare="0.22">
+            <div class="washi-tape tape-top" aria-hidden="true"></div>
+            <div class="cover-stamp">
+              <span>CERTIFIED</span>
+              <strong>10/10</strong>
+            </div>
+
+            <div class="polaroid-frame">
+              <img id="cover-gif" data-gif-key="../blush-edition/gifs/stitch_heart.gif" src="" alt="Cute Stitch hugging a pink heart GIF for Shaik Madaarbee" />
+              <span class="frame-chip" id="cover-chip">Cover Story • Cute &amp; Blushing</span>
+            </div>
+
+            <div class="polaroid-caption">
+              <p class="hand-note" id="cover-note">“Sending maximum cute energy straight to your desk!”</p>
+              <div class="polaroid-meta">
+                <span id="cover-sub">Vol. 01 • Shaik Madaarbee</span>
+                <button id="cover-like-btn" class="mini-heart" type="button" aria-label="Like this cover">
+                  <span id="cover-like-icon">♡</span>
+                  <span id="cover-like-count">10</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating mini sticky note -->
+          <div class="sticky-note" aria-hidden="true">
+            <span>psst…</span>
+            <p>drink 2 sips of water right now &amp; drop your shoulders!</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Infinite Marquee News Ticker -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>✦ EXCLUSIVE: SHAIK MADAARBEE OFFICIALLY OFF STRESS DUTY</span>
+          <span>✦ 20 HOLLYWOOD CUTE &amp; FUNNY GIFS INSIDE</span>
+          <span>✦ HAIR CLINIC REPORT: SMILE LEVELS CRITICALLY HIGH</span>
+          <span>✦ SILENT &amp; OFFICE-SAFE — NO COWORKER WILL SUSPECT A THING</span>
+          <span>✦ EXCLUSIVE: SHAIK MADAARBEE OFFICIALLY OFF STRESS DUTY</span>
+          <span>✦ 20 HOLLYWOOD CUTE &amp; FUNNY GIFS INSIDE</span>
+          <span>✦ HAIR CLINIC REPORT: SMILE LEVELS CRITICALLY HIGH</span>
+          <span>✦ SILENT &amp; OFFICE-SAFE — NO COWORKER WILL SUSPECT A THING</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SILENT DESK BUBBLE-POP ARCADE (COMPLIMENTS + RELIEF) -->
+    <section id="bubble-pop" class="section alt-surface">
+      <div class="container">
+        <div class="sec-head" data-aos="fade-up">
+          <span class="sec-tag tag-butter">Feature 01 • Silent Desk Fidget</span>
+          <h2 class="sec-title">Pop a Bubble, <em>Lose the Headache</em></h2>
+          <p class="sec-sub">Click each pastel bubble to pop a cheeky compliment or tiny relief reminder — completely silent for the office!</p>
+        </div>
+
+        <div class="pop-status" data-aos="fade-up">
+          <span id="pop-counter">0 / 12 popped</span>
+          <button id="pop-reset-btn" class="text-btn" type="button">
+            <i data-lucide="rotate-ccw"></i> Refill Bubbles
+          </button>
+        </div>
+
+        <div class="bubble-grid" id="bubble-grid" data-aos="fade-up" data-aos-delay="80">
+          <!-- Populated by script.js -->
+        </div>
+
+        <div class="pop-reveal-banner" id="pop-reveal-banner" aria-live="polite">
+          <span class="reveal-emoji">💌</span>
+          <p id="pop-reveal-text">Tap any colorful bubble above to pop your first desk compliment!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FULL POLAROID SCRAPBOOK WALL (ALL 22 GIFS) -->
+    <section id="polaroids" class="section">
+      <div class="container">
+        <div class="sec-head" data-aos="fade-up">
+          <span class="sec-tag tag-peach">Feature 02 • Collector’s Spread</span>
+          <h2 class="sec-title">The Complete <em>Polaroid Wall</em></h2>
+          <p class="sec-sub">Every single one of the 20 Hollywood GIFs in one dreamy spread. Filter by mood or tap any Polaroid for a full-size popup &amp; confetti burst!</p>
+        </div>
+
+        <div class="carousel-controls" data-aos="fade-up">
+          <button class="filter-chip active" type="button" data-wall-filter="all">All 20</button>
+          <button class="filter-chip" type="button" data-wall-filter="blush">Make Her Blush</button>
+          <button class="filter-chip" type="button" data-wall-filter="funny">Funny Office Mood</button>
+          <button class="filter-chip" type="button" data-wall-filter="sweet">Cute Comfort</button>
+        </div>
+
+        <div class="wall-stats" data-aos="fade-up">
+          <span class="wall-pill"><i data-lucide="heart"></i> Smiled at <strong id="liked-total">0</strong> / 20</span>
+          <button id="wall-confetti-btn" class="wall-pill wall-pill-btn" type="button">
+            <i data-lucide="party-popper"></i> Trigger Mini Confetti
+          </button>
+        </div>
+
+        <div class="polaroid-wall" id="polaroid-wall">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PLAYFUL FINALE TICKET -->
+    <section id="finale" class="section finale-section alt-surface">
+      <div class="container">
+        <div class="finale-ticket" data-aos="zoom-in-up" data-tilt data-tilt-max="4" data-tilt-speed="400">
+          <div class="ticket-notch notch-l" aria-hidden="true"></div>
+          <div class="ticket-notch notch-r" aria-hidden="true"></div>
+
+          <span class="sec-tag tag-pink">Back Cover • Honest Review</span>
+          <h2 class="finale-title">Okay Shaik Madaarbee…<br /><em>Did We Beat the Headache Yet?</em></h2>
+          <p class="finale-sub">
+            Be honest! At least one tiny smirk, one lifted eyebrow, or a little cheek blush counts as a win.
+          </p>
+
+          <div class="finale-gif-frame">
+            <img id="finale-gif" data-gif-key="../gifs/puss_eyes.gif" src="" alt="Cute pleading reaction GIF" />
+          </div>
+
+          <div class="finale-btns">
+            <button id="finale-yes-btn" class="btn btn-cherry btn-lg" type="button">
+              <i data-lucide="sparkles"></i>
+              <span>Yes! Officially Smiling &amp; Blushing</span>
+            </button>
+            <button id="finale-more-btn" class="btn btn-outline btn-lg" type="button">
+              <i data-lucide="laugh"></i>
+              <span>Deploy One More Funny GIF</span>
+            </button>
+          </div>
+
+          <!-- Instant Copy Reply Chips -->
+          <div class="reply-strip">
+            <span class="reply-strip-label">Tap to copy a reply straight to chat:</span>
+            <div class="reply-pills">
+              <button class="reply-pill" type="button" data-copy="Okay fine, you win! That magazine website actually made me blush at my desk 😂 Where's my chai?">
+                “Okay fine, you win! Where’s my chai?”
+              </button>
+              <button class="reply-pill" type="button" data-copy="Stoppp I'm trying to look serious at the hair clinic and your GIFs just broke my poker face!">
+                “Your GIFs broke my clinic poker face!”
+              </button>
+              <button class="reply-pill" type="button" data-copy="10/10 issue, I'm impressed ✨ Headache officially downgraded!">
+                “10/10 issue, headache downgraded ✨”
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">THE <em>Madaarbee</em> EDIT</p>
+      <p class="footer-copy">Crafted with free open-source plugins (Typed.js • AOS • Vanilla-Tilt • SweetAlert2 • canvas-confetti • Lucide) &amp; 20 offline-ready GIFs ✦</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING QUICK-LAUGH BUTTON -->
+  <button id="fab-gif" class="fab-gif" type="button" title="Pop a random cute/funny GIF!" aria-label="Pop a random cute or funny GIF">
+    <i data-lucide="gift"></i>
+    <span>Random GIF</span>
+  </button>
+
+  <!-- Free Open-Source Plugin Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://unpkg.com/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <script>
+const GIF_ASSETS = {
+  "../blush-edition/gifs/chandler_dance.gif": "chandler_dance.gif",
+  "../blush-edition/gifs/flynn_smolder.gif": "flynn_smolder.gif",
+  "../blush-edition/gifs/jim_grin.gif": "jim_grin.gif",
+  "../blush-edition/gifs/joey_how.gif": "joey_how.gif",
+  "../blush-edition/gifs/mrbean_smirk.gif": "mrbean_smirk.gif",
+  "../blush-edition/gifs/nick_wilde.gif": "nick_wilde.gif",
+  "../blush-edition/gifs/paulrudd_look.gif": "paulrudd_look.gif",
+  "../blush-edition/gifs/pratt_shock.gif": "pratt_shock.gif",
+  "../blush-edition/gifs/stitch_heart.gif": "stitch_heart.gif",
+  "../blush-edition/gifs/timothee_shy.gif": "timothee_shy.gif",
+  "../blush-edition/gifs/tom_smile.gif": "tom_smile.gif",
+  "../blush-edition/gifs/toothless_smile.gif": "toothless_smile.gif",
+  "../blush-edition/gifs/zendaya_wink.gif": "zendaya_wink.gif",
+  "../gifs/agnes.gif": "agnes.gif",
+  "../gifs/bale_nod.gif": "bale_nod.gif",
+  "../gifs/baymax_bump.gif": "baymax_bump.gif",
+  "../gifs/genie.gif": "genie.gif",
+  "../gifs/hearteyes.gif": "hearteyes.gif",
+  "../gifs/puss_eyes.gif": "puss_eyes.gif",
+  "../gifs/puss_hat.gif": "puss_hat.gif"
+};
+
+/* =====================================================================
+   THE MADAARBEE EDIT — Editorial Rom-Com Magazine Edition
+   Powered by free open-source plugins with graceful offline fallbacks
+   ===================================================================== */
+
+(() => {
+  "use strict";
+
+  const GIF_ITEMS = [
+    // Blush (6)
+    { id: "timothee_shy", src: GIF_ASSETS["../blush-edition/gifs/timothee_shy.gif"], category: "blush", label: "Blushing", title: "Acting Totally Chill", caption: "Me pretending I didn't redesign a whole magazine just to steal a smile from you." },
+    { id: "flynn_smolder", src: GIF_ASSETS["../blush-edition/gifs/flynn_smolder.gif"], category: "blush", label: "Blushing", title: "The Emergency Smolder", caption: "Did The Smolder cure the headache? Give it two more seconds and stop smirking." },
+    { id: "zendaya_wink", src: GIF_ASSETS["../blush-edition/gifs/zendaya_wink.gif"], category: "blush", label: "Blushing", title: "Coworker Walk-By Alert", caption: "That exact look when a coworker walks past and asks why you're grinning at your screen." },
+    { id: "nick_wilde", src: GIF_ASSETS["../blush-edition/gifs/nick_wilde.gif"], category: "blush", label: "Blushing", title: "Mission Smooth Operator", caption: "Casually leaning back after successfully making you blush silently at work." },
+    { id: "joey_how", src: GIF_ASSETS["../blush-edition/gifs/joey_how.gif"], category: "blush", label: "Blushing", title: "How You Doin'?", caption: "No seriously, Shaik Madaarbee — how is the headache doin' now?" },
+    { id: "paulrudd_look", src: GIF_ASSETS["../blush-edition/gifs/paulrudd_look.gif"], category: "blush", label: "Blushing", title: "Look At Us", caption: "You had a headache, I made a whole rom-com issue, and somehow you're smiling." },
+
+    // Funny (6)
+    { id: "chandler_dance", src: GIF_ASSETS["../blush-edition/gifs/chandler_dance.gif"], category: "funny", label: "Funny", title: "Victory Dance Live", caption: "Exact footage of me the moment you text back 'okay fine, I actually laughed'." },
+    { id: "mrbean_smirk", src: GIF_ASSETS["../blush-edition/gifs/mrbean_smirk.gif"], category: "funny", label: "Funny", title: "Fighting A Big Smile", caption: "Knowing full well you're losing the battle to keep a serious face at the clinic." },
+    { id: "jim_grin", src: GIF_ASSETS["../blush-edition/gifs/jim_grin.gif"], category: "funny", label: "Funny", title: "The Office Camera Stare", caption: "Staring into the imaginary lens every time someone suggests 'maybe drink warm water'." },
+    { id: "pratt_shock", src: GIF_ASSETS["../blush-edition/gifs/pratt_shock.gif"], category: "funny", label: "Funny", title: "Wait A Second…", caption: "Still making everyone else's hair look amazing while YOU have a headache? Icon behavior." },
+    { id: "genie", src: GIF_ASSETS["../gifs/genie.gif"], category: "funny", label: "Funny", title: "Three Official Wishes", caption: "1. Headache evicted. 2. Stress-free shift. 3. One giant smile right now." },
+    { id: "bale_nod", src: GIF_ASSETS["../gifs/bale_nod.gif"], category: "funny", label: "Funny", title: "Approval Nod", caption: "Quietly nodding in respect when you actually drop your shoulders and sip water." },
+
+    // Sweet (8)
+    { id: "baymax_bump", src: GIF_ASSETS["../gifs/baymax_bump.gif"], category: "sweet", label: "Sweet", title: "Baymax Desk Delivery", caption: "Sending an emergency fist-bump & calm vibes straight to your chair. Ba-la-la-la." },
+    { id: "stitch_heart", src: GIF_ASSETS["../blush-edition/gifs/stitch_heart.gif"], category: "sweet", label: "Sweet", title: "Maximum Hug Energy", caption: "Zero headache policy active. Only cozy tea, peace, and zero annoying calls." },
+    { id: "puss_eyes", src: GIF_ASSETS["../gifs/puss_eyes.gif"], category: "sweet", label: "Sweet", title: "Pretty Please Break", caption: "Look into those eyes and promise you'll rest your eyes for 5 minutes." },
+    { id: "puss_hat", src: GIF_ASSETS["../gifs/puss_hat.gif"], category: "sweet", label: "Sweet", title: "Salute To The Queen", caption: "Dramatic Hollywood tip of the hat for surviving a loud clinic day like a pro." },
+    { id: "toothless_smile", src: GIF_ASSETS["../blush-edition/gifs/toothless_smile.gif"], category: "sweet", label: "Sweet", title: "Goofy Cheer-Up Attempt", caption: "Doing whatever it takes to make you laugh without blowing your office cover." },
+    { id: "agnes", src: GIF_ASSETS["../gifs/agnes.gif"], category: "sweet", label: "Sweet", title: "Pure Happy Chaos", caption: "Channeling unstoppable wholesome energy until your temples stop throbbing." },
+    { id: "tom_smile", src: GIF_ASSETS["../blush-edition/gifs/tom_smile.gif"], category: "sweet", label: "Sweet", title: "The Headache-Gone Grin", caption: "That exact smile when the day finally gets soft and cozy." },
+    { id: "hearteyes", src: GIF_ASSETS["../gifs/hearteyes.gif"], category: "sweet", label: "Sweet", title: "Main Character Glow", caption: "How effortlessly you brighten up the clinic every single day — no filter needed." }
+  ];
+
+  const COVER_MOODS = {
+    blush: {
+      gif: GIF_ASSETS["../blush-edition/gifs/stitch_heart.gif"],
+      chip: "Cover Story • Cute & Blushing",
+      note: "“Sending maximum cute energy straight to your desk!”"
+    },
+    laugh: {
+      gif: GIF_ASSETS["../blush-edition/gifs/toothless_smile.gif"],
+      chip: "Cover Story • Cracking Up",
+      note: "“Trying my hardest to make you crack up at work!”"
+    },
+    pamper: {
+      gif: GIF_ASSETS["../gifs/baymax_bump.gif"],
+      chip: "Cover Story • Pampered",
+      note: "“Water sips, zero stress, and warm chai en route.”"
+    },
+    drama: {
+      gif: GIF_ASSETS["../gifs/agnes.gif"],
+      chip: "Cover Story • Pure Joy",
+      note: "“Me celebrating the second your headache disappears!”"
+    }
+  };
+
+  const BUBBLES = [
+    { emoji: "😳", label: "Pop me", tone: "tone-pink", msg: "Warning: someone at the hair clinic is about to catch you smiling at absolutely nothing." },
+    { emoji: "💧", label: "Sip tip", tone: "tone-mint", msg: "Quick check: take 3 slow sips of cool water right now. Your headache hates hydration!" },
+    { emoji: "✨", label: "Secret", tone: "tone-butter", msg: "You make ordinary days feel like the fun part of a rom-com movie." },
+    { emoji: "💆‍♀️", label: "Irony", tone: "tone-lavender", msg: "You literally fix everyone else's crown all day — time for someone to spoil yours." },
+    { emoji: "🎬", label: "Plot twist", tone: "tone-peach", msg: "Out of all the clinics in the city, crossing paths with you was the best plot twist." },
+    { emoji: "😌", label: "Posture", tone: "tone-mint", msg: "Drop your shoulders away from your ears and unclench your jaw. Better already, right?" },
+    { emoji: "☕", label: "Voucher", tone: "tone-butter", msg: "One fresh warm chai/coffee owed to you after work — strictly zero lukewarm office cups." },
+    { emoji: "😏", label: "Exposed", tone: "tone-pink", msg: "Admit it: that poker face you started reading this with just cracked by 20%." },
+    { emoji: "🌟", label: "Fact", tone: "tone-lavender", msg: "Even on a tired headache-y shift, you still quietly outshine half of Hollywood." },
+    { emoji: "🤫", label: "Tip", tone: "tone-peach", msg: "If someone asks why you're grinning, say 'just looking at a really funny chart.' Safe!" },
+    { emoji: "💖", label: "Note", tone: "tone-pink", msg: "Favorite notification of the day? Still you, Shaik Madaarbee. No close second." },
+    { emoji: "🏆", label: "Award", tone: "tone-butter", msg: "Gold medal for surviving the office with a headache AND still looking effortless." }
+  ];
+
+  // State
+  const likedIds = new Set();
+  const poppedIds = new Set();
+  let coverLikes = 10;
+  let coverLiked = false;
+  let currentFilter = "all";
+  let hardStage = 0;
+
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+  // Helper: Safe Confetti
+  function fireConfetti(opts = {}) {
+    if (typeof window.confetti === "function") {
+      window.confetti({
+        particleCount: opts.count || 65,
+        spread: opts.spread || 72,
+        origin: opts.origin || { y: 0.6 },
+        colors: ["#e84871", "#ffd966", "#ff9d78", "#dfd5fb", "#c9f0e0"]
+      });
+    }
+  }
+
+  // Helper: Show GIF popup via SweetAlert2 (with graceful offline fallback)
+  function openGifPopup(item) {
+    const isLiked = likedIds.has(item.id);
+    if (window.Swal) {
+      window.Swal.fire({
+        title: item.title,
+        html: `
+          <img src="${item.src}" alt="${item.title}" class="swal-mag-gif" />
+          <p style="margin:0.4rem 0 0;color:#5f4c53;font-size:0.95rem;">${item.caption}</p>
+        `,
+        showCancelButton: true,
+        confirmButtonText: isLiked ? "♥ Already made me smile!" : "♥ This made me smile",
+        cancelButtonText: "Close",
+        confirmButtonColor: "#e84871",
+        cancelButtonColor: "#22171c",
+        customClass: { popup: "swal-mag-popup" }
+      }).then((res) => {
+        if (res.isConfirmed && !likedIds.has(item.id)) {
+          toggleLike(item.id);
+        }
+      });
+    } else {
+      // Offline fallback modal
+      const wrap = document.createElement("div");
+      wrap.className = "offline-modal";
+      wrap.innerHTML = `
+        <div class="offline-modal-card">
+          <img src="${item.src}" alt="${item.title}" />
+          <h3 style="font-family:var(--font-display);margin:0.8rem 0 0.3rem;">${item.title}</h3>
+          <p style="color:var(--ink-soft);font-size:0.9rem;margin:0 0 1rem;">${item.caption}</p>
+          <button type="button" class="btn btn-cherry" id="om-like">${isLiked ? "♥ Liked!" : "♥ Made me smile"}</button>
+          <button type="button" class="btn btn-outline" id="om-close" style="margin-left:0.5rem;">Close</button>
+        </div>
+      `;
+      wrap.querySelector("#om-close").onclick = () => wrap.remove();
+      wrap.querySelector("#om-like").onclick = () => {
+        if (!likedIds.has(item.id)) toggleLike(item.id);
+        wrap.remove();
+      };
+      wrap.onclick = (e) => { if (e.target === wrap) wrap.remove(); };
+      document.body.appendChild(wrap);
+    }
+  }
+
+  function showRandomGif() {
+    const pick = GIF_ITEMS[Math.floor(Math.random() * GIF_ITEMS.length)];
+    openGifPopup(pick);
+  }
+
+  function notify(title, text) {
+    if (window.Swal) {
+      window.Swal.fire({
+        toast: true,
+        position: "top-end",
+        icon: "success",
+        title,
+        text,
+        showConfirmButton: false,
+        timer: 2400,
+        timerProgressBar: true
+      });
+    }
+  }
+
+  // ---------------- LIKE TRACKING ----------------
+  function toggleLike(id) {
+    if (likedIds.has(id)) {
+      likedIds.delete(id);
+    } else {
+      likedIds.add(id);
+      fireConfetti({ count: 30, spread: 55 });
+    }
+    $("#liked-total").textContent = String(likedIds.size);
+    $$(`[data-like-id="${id}"]`).forEach((btn) => {
+      const liked = likedIds.has(id);
+      btn.classList.toggle("is-liked", liked);
+      btn.textContent = liked ? "♥" : "♡";
+    });
+  }
+
+  // ---------------- COVER MOOD SWITCHER ----------------
+  $$(".mood-pill").forEach((pill) => {
+    pill.addEventListener("click", () => {
+      $$(".mood-pill").forEach((p) => p.classList.remove("active"));
+      pill.classList.add("active");
+      const m = COVER_MOODS[pill.getAttribute("data-mood")];
+      if (!m) return;
+      $("#cover-gif").src = m.gif;
+      $("#cover-chip").textContent = m.chip;
+      $("#cover-note").textContent = m.note;
+      fireConfetti({ count: 22, spread: 48, origin: { x: 0.72, y: 0.38 } });
+    });
+  });
+
+  $("#cover-like-btn").addEventListener("click", () => {
+    coverLiked = !coverLiked;
+    coverLikes += coverLiked ? 1 : -1;
+    $("#cover-like-icon").textContent = coverLiked ? "♥" : "♡";
+    $("#cover-like-count").textContent = String(coverLikes);
+    if (coverLiked) fireConfetti({ count: 35, origin: { x: 0.75, y: 0.55 } });
+  });
+
+  $("#random-gif-hero-btn").addEventListener("click", showRandomGif);
+  $("#fab-gif").addEventListener("click", showRandomGif);
+
+  // ---------------- BUBBLE POP ARCADE ----------------
+  function renderBubbles() {
+    const grid = $("#bubble-grid");
+    grid.innerHTML = "";
+    poppedIds.clear();
+    $("#pop-counter").textContent = `0 / ${BUBBLES.length} popped`;
+    $("#pop-reveal-text").textContent = "Tap any colorful bubble above to pop your first desk compliment!";
+
+    BUBBLES.forEach((b, idx) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = `bubble-btn ${b.tone}`;
+      btn.innerHTML = `<span class="b-emoji">${b.emoji}</span><span>${b.label}</span>`;
+      btn.addEventListener("click", () => {
+        if (poppedIds.has(idx)) {
+          $("#pop-reveal-text").textContent = b.msg;
+          return;
+        }
+        poppedIds.add(idx);
+        btn.classList.add("is-popped");
+        btn.innerHTML = `<span class="b-emoji">✓</span><span>Popped!</span>`;
+        $("#pop-counter").textContent = `${poppedIds.size} / ${BUBBLES.length} popped`;
+        $("#pop-reveal-text").textContent = b.msg;
+        fireConfetti({ count: 18, spread: 45 });
+        if (poppedIds.size === BUBBLES.length) {
+          fireConfetti({ count: 95, spread: 85 });
+          notify("All 12 bubbles popped!", "Headache officially evicted.");
+        }
+      });
+      grid.appendChild(btn);
+    });
+  }
+
+  $("#pop-reset-btn").addEventListener("click", renderBubbles);
+
+  // ---------------- FULL POLAROID WALL ----------------
+  function renderWall(filter = currentFilter) {
+    currentFilter = filter;
+    const wall = $("#polaroid-wall");
+    wall.innerHTML = "";
+    const list = filter === "all" ? GIF_ITEMS : GIF_ITEMS.filter((g) => g.category === filter);
+    list.forEach((item, i) => {
+      const card = document.createElement("article");
+      card.className = "wall-card";
+      card.setAttribute("data-aos", "fade-up");
+      card.setAttribute("data-aos-delay", String((i % 3) * 60));
+      const liked = likedIds.has(item.id);
+      card.innerHTML = `
+        <div class="wall-media">
+          <img src="${item.src}" alt="${item.title}" loading="lazy" />
+          <button class="wall-heart ${liked ? "is-liked" : ""}" data-like-id="${item.id}" type="button" aria-label="Like ${item.title}">${liked ? "♥" : "♡"}</button>
+        </div>
+        <div class="wall-body">
+          <h3>${item.title}</h3>
+          <p>${item.caption}</p>
+        </div>
+      `;
+      card.querySelector(".wall-heart").addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleLike(item.id);
+      });
+      card.addEventListener("click", () => openGifPopup(item));
+      wall.appendChild(card);
+    });
+    if (window.AOS && typeof window.AOS.refreshHard === "function") {
+      window.AOS.refreshHard();
+    }
+  }
+
+  $$("[data-wall-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      $$("[data-wall-filter]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderWall(btn.getAttribute("data-wall-filter"));
+    });
+  });
+
+  $("#wall-confetti-btn").addEventListener("click", () => {
+    fireConfetti({ count: 100, spread: 90 });
+  });
+
+  // ---------------- FINALE ----------------
+  const MORE_GIFS = [
+    { gif: GIF_ASSETS["../blush-edition/gifs/toothless_smile.gif"], btn: "Okay… one more cute try!" },
+    { gif: GIF_ASSETS["../blush-edition/gifs/nick_wilde.gif"], btn: "Still fighting the smirk?" },
+    { gif: GIF_ASSETS["../blush-edition/gifs/stitch_heart.gif"], btn: "Maximum adorable mode!" },
+    { gif: GIF_ASSETS["../blush-edition/gifs/chandler_dance.gif"], btn: "Fine, I give up, click Yes!" }
+  ];
+
+  $("#finale-more-btn").addEventListener("click", () => {
+    const step = MORE_GIFS[hardStage % MORE_GIFS.length];
+    hardStage += 1;
+    $("#finale-gif").src = step.gif;
+    $("#finale-more-btn").innerHTML = `<span>${step.btn}</span>`;
+    fireConfetti({ count: 25, spread: 50 });
+  });
+
+  $("#finale-yes-btn").addEventListener("click", () => {
+    const winGif = GIF_ITEMS.find((g) => g.id === "stitch_heart").src;
+    $("#finale-gif").src = winGif;
+    fireConfetti({ count: 130, spread: 95 });
+    setTimeout(() => fireConfetti({ count: 70, spread: 75, origin: { x: 0.25, y: 0.5 } }), 250);
+    setTimeout(() => fireConfetti({ count: 70, spread: 75, origin: { x: 0.75, y: 0.5 } }), 420);
+    if (window.Swal) {
+      window.Swal.fire({
+        title: "Mission Accomplished! 🏆",
+        html: `
+          <img src="${winGif}" alt="Cute Stitch heart celebration" class="swal-mag-gif" />
+          <p style="margin:0.4rem 0 0;color:#5f4c53;">One officially impressed, slightly blushing <strong>Shaik Madaarbee</strong>.<br />Now sip some water, rest your eyes, and claim your post-office chai voucher!</p>
+        `,
+        confirmButtonText: "Redeemed ✨",
+        confirmButtonColor: "#e84871",
+        customClass: { popup: "swal-mag-popup" }
+      });
+    }
+  });
+
+  // ---------------- COPY REPLY CHIPS ----------------
+  $$("[data-copy]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const text = btn.getAttribute("data-copy");
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      notify("Reply copied!", "Paste it right into chat.");
+    });
+  });
+
+
+  document.querySelectorAll("img[data-gif-key]").forEach((img) => {
+    const key = img.getAttribute("data-gif-key");
+    if (GIF_ASSETS[key]) img.src = GIF_ASSETS[key];
+  });
+
+  // ---------------- INIT PLUGINS ----------------
+  renderBubbles();
+  renderWall("all");
+
+  if (window.lucide && typeof window.lucide.createIcons === "function") {
+    window.lucide.createIcons();
+  }
+
+  if (window.Typed) {
+    new window.Typed("#typed-headline", {
+      strings: [
+        "Hair clinic icon caught smiling at her desk.",
+        "20 Hollywood GIFs deployed to fight one headache.",
+        "Estimated cheek blush rising rapidly at 3:00 PM.",
+        "Doctor confirms: tea &amp; compliments work best."
+      ],
+      typeSpeed: 42,
+      backSpeed: 24,
+      backDelay: 1900,
+      loop: true
+    });
+  } else {
+    $("#typed-headline").textContent = "Hair clinic icon caught smiling at her desk.";
+  }
+
+  if (window.AOS && typeof window.AOS.init === "function") {
+    window.AOS.init({ duration: 650, once: true, offset: 50 });
+  }
+
+  if (window.VanillaTilt && typeof window.VanillaTilt.init === "function") {
+    window.VanillaTilt.init(document.querySelectorAll("[data-tilt]"));
+  }
+})();
+
+</script>
+</body>
+</html>
